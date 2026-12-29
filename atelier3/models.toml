@@ -1,0 +1,50 @@
+[panier_total]
+entrees = ["panier_detail"]
+materialisation = "partition"
+partition = "mois"
+
+[observations]
+entrees = ["amont.interface_observations"]
+materialisation = "vue"
+
+[change_mensuel]
+entrees = ["observations"]
+familles = ["FX"]
+materialisation = "partition"
+partition = "mois"
+
+[panier_detail]
+entrees = ["change_mensuel"]
+fichiers = ["reference/panier.csv"]
+materialisation = "partition"
+partition = "mois"
+
+[ref_indicateurs]
+entrees = ["observations"]
+fichiers = ["reference/libelles.csv"]
+materialisation = "table"
+
+[prix_mensuels]
+entrees = ["observations"]
+familles = ["IPC"]
+materialisation = "partition"
+partition = "mois"
+decalages = [0, 1, 12]
+
+[prix_annuels]
+entrees = ["prix_mensuels"]
+materialisation = "partition"
+partition = "annee"
+
+[derniere_valeur]
+entrees = ["observations"]
+materialisation = "fusion"
+cle = ["indicateur", "pays"]
+
+[chiffres_cles]
+entrees = ["prix_mensuels", "prix_annuels", "change_mensuel", "panier_total", "derniere_valeur", "ref_indicateurs"]
+materialisation = "table"
+
+[chiffres_cles_instantane]
+entrees = ["chiffres_cles"]
+materialisation = "instantane"

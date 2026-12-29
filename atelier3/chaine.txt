@@ -1,0 +1,35 @@
+﻿
+1. Ingestion (atelier 1)
+bam        2026-12-23  lot bam-20261223         chargé         2 fichier(s)    17 lignes lues    17 ajoutées
+hcp_note   2026-12-23  lot hcp_note-20261223    vide           0 fichier(s)
+bam        2026-12-24  lot bam-20261224         chargé         2 fichier(s)    17 lignes lues    17 ajoutées
+hcp_note   2026-12-24  lot hcp_note-20261224    vide           0 fichier(s)
+
+2. Préparation et qualité (atelier 2)
+bam-20261223             17 lues    17 gardées    0 en quarantaine    0 avertissement(s)  publié
+bam-20261224             17 lues    17 gardées    0 en quarantaine    0 avertissement(s)  publié
+2 lot(s) préparé(s), 2 publié(s)
+
+3. Transformation (atelier 3)
+2 lot(s) à prendre en compte
+observations               vue         toujours à jour
+change_mensuel             partition      17 lignes 2026-12
+ref_indicateurs            table         433 lignes
+prix_mensuels              partition   rien à faire
+derniere_valeur            fusion        457 lignes 2026-12
+panier_detail              partition       4 lignes 2026-12
+prix_annuels               partition   rien à faire
+panier_total               partition       2 lignes 2026-12
+chiffres_cles              table           7 lignes
+chiffres_cles_instantane   instantane     35 lignes
+
+4. Incrémental et recalcul complet : même résultat ?
+panier_total               identique
+change_mensuel             identique
+panier_detail              identique
+ref_indicateurs            identique
+prix_mensuels              identique
+prix_annuels               identique
+derniere_valeur            identique
+chiffres_cles              identique
+Incrémental = recalcul complet

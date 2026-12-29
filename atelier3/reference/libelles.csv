@@ -1,0 +1,30 @@
+indicateur,libelle
+IPC_ENSEMBLE,"Prix à la consommation, ensemble"
+IPC_01,Produits alimentaires et boissons non alcoolisées
+IPC_02,Boissons alcoolisées et tabac
+IPC_03,Articles d'habillement et chaussures
+IPC_04,"Logement, eau, gaz, électricité et autres combustibles"
+IPC_05,"Meubles, articles de ménage et entretien courant du foyer"
+IPC_06,Santé
+IPC_07,Transports
+IPC_08,Communications
+IPC_09,Loisirs et culture
+IPC_10,Enseignement
+IPC_11,Restaurants et hôtels
+IPC_12,Biens et services divers
+IPC_PRODUITS_ALIMENTAIRES,Produits alimentaires
+IPC_PRODUITS_NON_ALIMENTAIRES,Produits non alimentaires
+FX_EUR,Euro
+FX_USD,Dollar américain
+FX_GBP,Livre sterling
+FX_CHF,Franc suisse
+FX_CAD,Dollar canadien
+FX_JPY,Yen japonais
+FX_CNY,Yuan chinois
+FX_SAR,Riyal saoudien
+FX_XOF,Franc CFA
+WB_NY.GDP.MKTP.KD.ZG,Croissance du PIB
+WB_FP.CPI.TOTL.ZG,Inflation annuelle (Banque mondiale)
+WB_SL.UEM.TOTL.ZS,Taux de chômage
+WB_NE.EXP.GNFS.ZS,Exportations en part du PIB
+WB_BN.CAB.XOKA.GD.ZS,Solde courant en part du PIB

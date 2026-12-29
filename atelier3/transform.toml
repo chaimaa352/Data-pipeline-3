@@ -1,0 +1,5 @@
+[input]
+database = "../atelier2/var/clean.duckdb"
+
+[output]
+database = "var/indicators.duckdb"

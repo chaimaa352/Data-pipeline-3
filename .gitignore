@@ -1,0 +1,5 @@
+atelier1/
+var/
+.venv/
+.env
+__pycache__/

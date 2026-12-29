@@ -1,0 +1,7 @@
+batch_id,series_id,period,value,reason,author
+bam-20261204,FX_CAD_MAD,2026-12-04,6.3969,republié par BAM le 2026-12-05,binome
+bam-20261204,FX_CHF_MAD,2026-12-04,11.6038,republié par BAM le 2026-12-05,binome
+bam-20261204,FX_CNY_MAD,2026-12-04,1.2719,republié par BAM le 2026-12-05,binome
+hcp_cpi-20261102,CPI_TOTAL,2026-02-01,119.8,février révisé par le HCP,binome
+hcp_cpi-20261102,CPI_01,2026-02-01,130.0,février révisé par le HCP,binome
+bam-20261202,FX_USD_MAD,2026-12-02,8.8883,cours du dollar vérifié auprès de BAM,binome
